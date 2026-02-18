@@ -1,0 +1,26 @@
+/* main.css: imports and theme */
+@import url('./base.css');
+@import url('./utilities.css');
+@import url('./layout.css');
+@import url('./components.css');
+
+:root {
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f1115;
+    --surface: #161a22;
+    --text: #e6e6e6;
+    --muted: #9aa4b2;
+    --primary: #7aa2f7;
+    --primary-contrast: #0b1020;
+    --success: #9ece6a;
+    --danger: #f7768e;
+    --warning: #e0af68;
+    --border: #2a2f3a;
+    --shadow: 0 2px 8px rgba(0,0,0,.2);
+    --shadow-lg: 0 10px 25px rgba(0,0,0,.3);
+  }
+}
